@@ -46,4 +46,4 @@ shopsphere/
 
 # Project flow
 
-![alt text](mermaid-diagram.png)
+![alt text](assets/mermaid-diagram.png)
