@@ -43,3 +43,7 @@ shopsphere/
 │
 ├── README.md
 └── .gitignore
+
+# Project flow
+
+![alt text](mermaid-diagram.png)
