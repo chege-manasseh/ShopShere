@@ -78,3 +78,9 @@ header {
 }
 .main-content {
 }
+.trust-badges {
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
