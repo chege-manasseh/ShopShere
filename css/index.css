@@ -72,9 +72,11 @@ header {
   border-style: 1px solid white;
   justify-content: center;
 }
-.featured {
+.featured-inner {
   text-align: center;
-  display: flex;
+  display:flex;
+  justify-content: center;
+  gap: 1rem;
 }
 .main-content {
 }
@@ -83,4 +85,8 @@ header {
   display: flex;
   justify-content: space-around;
   gap: 1rem;
+}
+.featured-title {
+  font-size: 24px;
+  text-align: center;
 }
