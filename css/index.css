@@ -1,5 +1,6 @@
 * {
   font-family: sans-serif;
+  box-sizing: border-box;
 }
 header {
   display: grid;
@@ -16,7 +17,13 @@ header {
   align-items: center;
   gap: 1rem;
 }
-
+.main-content {
+  background-color: #e5e2dc;
+  height: 40vh;
+  display: flex;
+  margin: auto;
+  justify-content:space-around;
+}
 .logo {
   font-size: 24px;
   font-weight: bold;
@@ -58,10 +65,7 @@ header {
 }
 .shop-btn {
   margin: 10px auto 0;
-  padding-top: 10px;
-  padding-bottom: 5px;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding: 10px 10px;
   display: block;
   border: none;
   height: 45px;
@@ -79,10 +83,7 @@ header {
   justify-content: center;
   gap: 1rem;
 }
-.main-content {
-  background-color: #e5e2dc;
-  height: 40vh;
-}
+
 .trust-badges {
   text-align: center;
   display: flex;
