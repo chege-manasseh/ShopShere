@@ -12,7 +12,7 @@ header {
   border-bottom: 1px solid #eceae6; /* Subtle divider line like the screenshot */
 }
 .header-inner {
-  width: 100%; 
+  width: 100%;
   margin: 0 auto;
   height: 70px;
   padding: 0 30px;
@@ -42,7 +42,7 @@ header {
 }
 
 .nav-list a:hover {
-  color: #e86f2c; 
+  color: #e86f2c;
 }
 
 .header-actions {
@@ -120,10 +120,26 @@ header {
 }
 
 .trust-badges {
-  text-align: center;
+  max-width: 70%;
+  margin: 0 auto;
+  padding: 24px 0;
   display: flex;
   justify-content: space-around;
-  gap: 1rem;
+  align-items: center;
+  border-bottom: 1px solid #eceae6;
+}
+.badge-item {
+  flex: 1; /* Gives all 3 columns equal width */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px; /* Space between icon and text */
+  color: #3a404a;
+  font-size: 16px;
+}
+/* Adds the vertical gray divider between items, skipping the last one */
+.badge-item:not(:last-child) {
+  border-right: 1px solid #e2e0dc;
 }
 .featured-title {
   font-size: 24px;
