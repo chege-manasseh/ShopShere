@@ -6,69 +6,6 @@ body {
   margin: 0; /* Removes the white border around the whole page */
   color: #2f3542;
 }
-
-header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #eceae6; /* Subtle divider line like the screenshot */
-}
-.header-inner {
-  width: 100%;
-  margin: 0 auto;
-  height: 70px;
-  padding: 0 30px;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr; /* Keeps nav links dead-center */
-  align-items: center;
-}
-.logo {
-  margin: 0;
-  font-size: 22px;
-  font-weight: 700;
-  color: #3a404a;
-}
-.nav-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  gap: 28px;
-  font-size: 16px;
-}
-
-.nav-list a {
-  text-decoration: none;
-  color: #4a5058;
-  transition: color 0.2s;
-}
-
-.nav-list a:hover {
-  color: #e86f2c;
-}
-
-.header-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 18px;
-}
-
-.icon-btn {
-  background: none;
-  border: none;
-  padding: 0;
-  color: #3a404a;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-
-.status-dot {
-  width: 4px;
-  height: 4px;
-  background-color: #3a404a;
-  border-radius: 50%;
-}
 .main-content {
   background-color: #e5e2dc;
   height: 40vh;
