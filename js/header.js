@@ -1,3 +1,10 @@
+if (!document.querySelector('link[href="css/header.css"]')) {
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "css/header.css";
+  document.head.appendChild(link);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const placeholder = document.getElementById("header");
   if (!placeholder) return;
@@ -8,7 +15,9 @@ document.addEventListener("DOMContentLoaded", () => {
       return response.text();
     })
     .then((html) => {
-      const header = new DOMParser().parseFromString(html, "text/html").querySelector("header");
+      const header = new DOMParser()
+        .parseFromString(html, "text/html")
+        .querySelector("header");
       if (!header) throw new Error("No header found in header.html");
       placeholder.replaceChildren(header);
 
