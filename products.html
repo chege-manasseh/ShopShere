@@ -1,14 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>New Arrivals</title>
-    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/products.css" />
     <script src="js/header.js" defer></script>
-</head>
-<body>
+  </head>
+  <body>
     <div id="header"></div>
-    
-</body>
+    <div class="products">
+      <aside class="filters">
+        <h1>Filters</h1>
+        <p>Category</p>
+        <p>Price</p>
+        <p>Brand</p>
+        <p>Rating</p>
+      </aside>
+      <main class="product-section">
+        <form class="sort-form">
+          <label>Sort by:</label>
+          <select id="sort-select">
+            <option value="newest">Newest</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="rating">Rating</option>
+          </select>
+        </form>
+        <div class="product-card">
+          <img src="{image}" alt="{title}" />
+          <p>{title}</p>
+          <p>{price}</p>
+          <p>{rating}</p>
+        </div>
+      </main>
+    </div>
+  </body>
 </html>
