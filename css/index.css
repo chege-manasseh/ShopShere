@@ -113,7 +113,6 @@ header {
   border-style: 1px solid white;
 }
 
-
 .trust-badges {
   max-width: 70%;
   margin: 0 auto;
@@ -136,6 +135,9 @@ header {
 .badge-item:not(:last-child) {
   border-right: 1px solid #e2e0dc;
 }
+.featured {
+  padding: 1rem;
+}
 
 .featured h2 {
   margin-bottom: 1rem;
@@ -144,16 +146,27 @@ header {
 }
 
 .featured-inner {
-  width:95%;
+  width: 800px;
+  margin: 0 auto;
   text-align: center;
-  display: flex;
-  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 1rem;
 }
 .featured-item {
   text-align: center;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  background: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
-.featured img{
-  max-height: 80px;
+.featured img {
+  width: 100%;
+  display: block;
+  height: 120px;
+  object-fit: cover;
+  background: #e5e2dc;
+}
+.featured-item p {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  font-size: 17px;
 }
