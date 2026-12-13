@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product details</title>
+  </head>
+  <body>
+    <dialog class="product-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <h2 id="dialog-title">Quick view</h2>
+        <button type="button" class="dialog-close" aria-label="Close product details">&times;</button>
+      </div>
+      <div class="dialog-content">
+        <div class="gallery">
+          <div class="gallery-image">
+            <img class="gallery-current" alt="" />
+            <button type="button" class="gallery-previous" aria-label="Previous image">&#8249;</button>
+            <button type="button" class="gallery-next" aria-label="Next image">&#8250;</button>
+          </div>
+          <p class="gallery-position" aria-live="polite"></p>
+          <div class="gallery-thumbnails" aria-label="Product images"></div>
+        </div>
+        <div class="dialog-details"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
