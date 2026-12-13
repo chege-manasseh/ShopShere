@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - ShopShere</title>
+    <link rel="stylesheet" href="css/commerce.css" />
+    <script src="js/cart-store.js" defer></script>
+    <script src="js/header.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
+    <main class="commerce-layout checkout-layout">
+      <section class="commerce-main">
+        <h1>Checkout</h1>
+        <p class="demo-notice">Demo only: no payment is collected and no order or shipping information is sent.</p>
+        <p id="checkout-error" class="error" role="alert"></p>
+        <div id="confirmation" role="status" hidden></div>
+        <form id="checkout-form">
+          <h2>Shipping information</h2>
+          <label for="full-name">Full name</label>
+          <input id="full-name" name="name" autocomplete="name" required />
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+          <label for="address">Street address</label>
+          <input id="address" name="address" autocomplete="street-address" required />
+          <label for="country">Country</label>
+          <input id="country" name="country" autocomplete="country-name" required />
+          <div class="address-fields">
+            <div><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" required /></div>
+            <div><label for="region">State / region</label><input id="region" name="region" autocomplete="address-level1" required /></div>
+            <div><label for="postal">Postal code</label><input id="postal" name="postal" autocomplete="postal-code" required /></div>
+          </div>
+        </form>
+        <a class="back-link" href="cart.html">← Back to cart</a>
+      </section>
+      <aside class="commerce-summary" id="checkout-summary">
+        <h2>Review your cart</h2>
+        <div id="checkout-items"></div>
+        <div class="summary-row"><span>Subtotal</span><strong id="checkout-subtotal">$0.00</strong></div>
+        <div class="summary-row"><span>Shipping</span><strong>Free</strong></div>
+        <div class="summary-row summary-total"><span>Total</span><strong id="checkout-total">$0.00</strong></div>
+        <button id="confirm-order" class="primary-button" type="submit" form="checkout-form">Confirm demo order</button>
+        <p class="summary-note">Listed prices. No payment or order will be processed.</p>
+      </aside>
+    </main>
+  </body>
+</html>

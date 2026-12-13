@@ -21,6 +21,22 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!header) throw new Error("No header found in header.html");
       placeholder.replaceChildren(header);
 
+      const cartLink = header.querySelector(".cart-link");
+      function updateCartCount() {
+        try {
+          const count = Cart.read().reduce((sum, item) => sum + item.quantity, 0);
+          cartLink.querySelector(".cart-count").textContent = count;
+          cartLink.setAttribute("aria-label", `Cart, ${count} ${count === 1 ? "item" : "items"}`);
+        } catch (error) {
+          console.error("Could not read cart:", error);
+          cartLink.querySelector(".cart-count").textContent = "!";
+          cartLink.setAttribute("aria-label", "Cart unavailable");
+        }
+      }
+      updateCartCount();
+      window.addEventListener("cartchange", updateCartCount);
+      window.addEventListener("storage", updateCartCount);
+
       const searchBtn = document.getElementById("search-btn");
       if (searchBtn) {
         searchBtn.addEventListener("click", () => {

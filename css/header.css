@@ -57,6 +57,23 @@ header {
   align-items: center;
   text-decoration: none;
 }
+.cart-link {
+  position: relative;
+}
+.cart-count {
+  position: absolute;
+  top: -9px;
+  right: -11px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 3px;
+  border-radius: 50%;
+  background: #e86f2c;
+  color: white;
+  font-size: 10px;
+  line-height: 17px;
+  text-align: center;
+}
 
 .status-dot {
   width: 4px;

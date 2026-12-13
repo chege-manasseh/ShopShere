@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping cart - ShopShere</title>
+    <link rel="stylesheet" href="css/commerce.css" />
+    <script src="js/cart-store.js" defer></script>
+    <script src="js/header.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
+    <main class="commerce-layout cart-layout">
+      <section class="commerce-main">
+        <div class="section-heading"><h1>Shopping cart</h1><span id="cart-count"></span></div>
+        <p id="cart-error" class="error" role="alert"></p>
+        <div id="cart-items"></div>
+        <a class="back-link" href="products.html">← Continue shopping</a>
+      </section>
+      <aside class="commerce-summary">
+        <h2>Summary</h2>
+        <div class="summary-row"><span>Items</span><strong id="cart-subtotal">$0.00</strong></div>
+        <div class="summary-row"><span>Shipping</span><strong>Free</strong></div>
+        <p class="summary-note">Listed prices; product discounts are not applied in this demo.</p>
+        <div class="summary-row summary-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+        <a id="checkout-link" class="primary-button" href="checkout.html">Checkout</a>
+      </aside>
+    </main>
+  </body>
+</html>

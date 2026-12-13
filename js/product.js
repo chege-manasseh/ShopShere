@@ -154,12 +154,24 @@ async function openProductDetails(product) {
     const actions = addText("div", "", "dialog-actions");
     const cart = addText("button", "Add to cart", "dialog-cart", actions);
     cart.type = "button";
-    cart.disabled = true;
+    cart.disabled = product.stock < minimum;
     const wishlist = addText("button", "♡", "dialog-wishlist", actions);
     wishlist.type = "button";
     wishlist.disabled = true;
     wishlist.setAttribute("aria-label", "Wishlist unavailable");
-    addText("p", "Cart and wishlist coming soon", "quantity-note");
+    const cartMessage = addText("p", product.stock < minimum
+      ? "The minimum order quantity exceeds the available stock."
+      : "Wishlist coming soon.", "quantity-note");
+    cartMessage.setAttribute("role", "status");
+    cart.addEventListener("click", () => {
+      try {
+        Cart.add(product, selectedQuantity);
+        cartMessage.textContent = "Added to cart.";
+      } catch (error) {
+        console.error("Could not add product to cart:", error);
+        cartMessage.textContent = error.message || "Could not add product to cart.";
+      }
+    });
 
     const benefits = addText("div", "", "dialog-benefits");
     if (product.shippingInformation) addText("span", product.shippingInformation, "", benefits);

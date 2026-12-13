@@ -6,6 +6,7 @@
     <title>New Arrivals</title>
     <link rel="stylesheet" href="css/products.css" />
     <link rel="stylesheet" href="css/product.css" />
+    <script src="js/cart-store.js" defer></script>
     <script src="js/header.js" defer></script>
     <script src="js/product.js" defer></script>
     <script src="js/products.js" defer></script>
@@ -14,27 +15,51 @@
     <div id="header"></div>
     <div class="products">
       <aside class="filters">
-        <h1>Filters</h1>
-        <p>Category</p>
-        <p>Price</p>
-        <p>Brand</p>
-        <p>Rating</p>
+        <div class="filter-heading"><h1>Filters</h1><button type="button" id="clear-filters">Clear all</button></div>
+        <form id="filters-form">
+          <label for="filter-category">Category</label>
+          <select id="filter-category"><option value="">All categories</option></select>
+          <label for="filter-brand">Brand</label>
+          <select id="filter-brand"><option value="">All brands</option></select>
+          <fieldset>
+            <legend>Price</legend>
+            <div class="price-range">
+              <label for="filter-min-price">Min ($)</label>
+              <input id="filter-min-price" type="number" min="0" step="0.01" placeholder="0" />
+              <label for="filter-max-price">Max ($)</label>
+              <input id="filter-max-price" type="number" min="0" step="0.01" placeholder="Any" />
+            </div>
+          </fieldset>
+          <label for="filter-rating">Minimum rating</label>
+          <select id="filter-rating">
+            <option value="0">Any rating</option>
+            <option value="4">4 stars & up</option>
+            <option value="3">3 stars & up</option>
+            <option value="2">2 stars & up</option>
+            <option value="1">1 star & up</option>
+          </select>
+          <label class="filter-checkbox"><input type="checkbox" id="filter-stock" /> In stock</label>
+          <label class="filter-checkbox"><input type="checkbox" id="filter-discount" /> On sale</label>
+        </form>
       </aside>
       <main class="product-section">
         <section class="top-bar">
           <form class="sort-form">
-            <input class="search-input" type="text" placeholder="Search" />
+            <input class="search-input" type="search" placeholder="Search products" aria-label="Search products" />
             <div class="sort-group">
-              <label>Sort by:</label>
+              <label for="sort-select">Sort by:</label>
               <select id="sort-select">
                 <option value="newest">Newest</option>
                 <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
                 <option value="rating">Rating</option>
+                <option value="name">Name</option>
               </select>
             </div>
           </form>
         </section>
         <p id="product-error" role="alert"></p>
+        <p id="product-count" role="status">Loading products...</p>
         <section class="products-list" id="product-grid"></section>
       </main>
     </div>

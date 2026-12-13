@@ -48,6 +48,8 @@ body {
   background: #e86f2c;
   border-radius: 4px;
   border-style: 1px solid white;
+  text-align: center;
+  text-decoration: none;
 }
 
 .trust-badges {

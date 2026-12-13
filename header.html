@@ -10,7 +10,7 @@
     <h1 class="logo">ShopShere</h1>
     <nav id="main-nav">
       <ul class="nav-list">
-        <li><a href="index.html">Shop</a></li>
+        <li><a href="index.html">Home</a></li>
         <li><a href="products.html">New Arrivals</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -18,7 +18,7 @@
     </nav>
     <div class="header-actions">
       <!-- Search Icon Button -->
-      <button type="button" class="icon-btn" aria-label="Search">
+      <button type="button" id="search-btn" class="icon-btn" aria-label="Search">
         <svg
           width="20"
           height="20"
@@ -52,7 +52,7 @@
       </a>
 
       <!-- Cart Icon -->
-      <a href="#cart" class="icon-btn" aria-label="Cart">
+      <a href="cart.html" class="icon-btn cart-link" aria-label="Cart, 0 items">
         <svg
           width="20"
           height="20"
@@ -69,6 +69,7 @@
             d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
           ></path>
         </svg>
+        <span class="cart-count" aria-hidden="true">0</span>
       </a>
 
       <!-- Small dot indicator on far right -->
