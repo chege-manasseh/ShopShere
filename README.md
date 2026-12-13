@@ -1,5 +1,6 @@
 # ShopShere
 
+# Store
 ## Store demo
 
 Serve the project over HTTP (for example with Live Server). The products page loads the
