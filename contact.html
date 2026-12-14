@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact information for the ShopShere storefront demo." />
+    <title>Contact - ShopShere</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="css/info.css" />
+    <script src="js/cart-store.js" defer></script>
+    <script src="js/header.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
+    <main>
+      <section class="contact-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h1>We'd love to hear from you.</h1>
+        <p>Questions or feedback about ShopShere? Here's how to reach the project.</p>
+      </section>
+      <section class="contact-layout" aria-label="Contact information">
+        <div class="contact-details">
+          <p class="eyebrow">Contact details</p>
+          <h2>Let's connect.</h2>
+          <p>ShopShere is a storefront demo. The contact form is not connected, so it cannot send messages.</p>
+          <div class="contact-detail">
+            <h3>Email</h3>
+            <p>chegemanasseh2@gmail.com</p>
+          </div>
+          <div class="contact-detail">
+            <h3>Looking for something?</h3>
+            <p>Browse the demo catalog or learn more about the project.</p>
+            <div class="contact-links"><a href="products.html">Explore products →</a><a href="about.html">About ShopShere →</a></div>
+          </div>
+        </div>
+        <div class="contact-form-panel">
+          <h2>Send a message</h2>
+          <p id="form-notice" class="form-notice">Form preview only. Messages cannot be sent from this page yet.</p>
+          <form aria-describedby="form-notice">
+            <fieldset disabled>
+              <label for="contact-name">Your name</label>
+              <input id="contact-name" type="text" placeholder="Enter your name" />
+              <label for="contact-email">Email address</label>
+              <input id="contact-email" type="email" placeholder="Enter your email" />
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="5" placeholder="How can we help?"></textarea>
+              <button type="submit">Send message</button>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="info-footer"><span>ShopShere · Storefront demo</span><a href="about.html">About</a></footer>
+  </body>
+</html>
